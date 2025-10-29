@@ -1,0 +1,6 @@
+# === Encrypted Chat Application (AES-CBC) ===
+# Python version: 3.11.9 or higher
+# This file lists all dependencies required for both client and server.
+
+cryptography==46.0.3      # For AES encryption/decryption and key derivation
+pybase64==1.4.2           # For efficient Base64 encoding/decoding (used by cryptography internally)
